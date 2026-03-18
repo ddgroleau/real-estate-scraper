@@ -1,0 +1,5 @@
+app.log
+.env
+*.csv
+.venv
+__pycache__
